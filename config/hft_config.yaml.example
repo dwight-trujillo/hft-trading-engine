@@ -1,8 +1,0 @@
-market_data:
-  feeds:
-    - name: "binary_exchange_feed"
-      type: "binary"
-      host: "binary.exchange.com"
-      port: 9001
-      buffer_size: 16777216
-      instrument_ids: [1001, 1002]
